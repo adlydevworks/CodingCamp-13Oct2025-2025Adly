@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Todo List Web Application</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="card header">
+      <h1>Todo List</h1>
+    </header>
+
+    <section class="card todo-card">
+      <form id="todo-form" class="todo-form" novalidate>
+        <input id="task-input" type="text" placeholder="Add a todo . . ." autocomplete="off" />
+        <input id="date-input" type="date" placeholder="mm/dd/yyyy" />
+        <button id="add-btn" type="submit" title="Add task">+</button>
+      </form>
+
+      <div class="controls">
+        <div class="left-controls">
+          <select id="filter-select" aria-label="Filter tasks">
+            <option value="all">All</option>
+            <option value="pending">Pending</option>
+            <option value="completed">Completed</option>
+            <option value="overdue">Overdue</option>
+          </select>
+          <button id="filter-btn" class="btn small">Filter</button>
+        </div>
+        <div class="right-controls">
+          <button id="delete-all-btn" class="btn danger small">Delete All</button>
+        </div>
+      </div>
+
+      <table class="todo-table" aria-describedby="todo-list">
+        <thead>
+          <tr>
+            <th>TASK</th>
+            <th>DUE DATE</th>
+            <th>STATUS</th>
+            <th>ACTIONS</th>
+          </tr>
+        </thead>
+        <tbody id="todo-list">
+          <tr class="empty-row"><td colspan="4">No task found</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <footer class="card footer">
+      <small>Simple To-Do List • Saved locally in your browser</small>
+    </footer>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
